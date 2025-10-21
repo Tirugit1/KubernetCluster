@@ -12,9 +12,9 @@
 ~H
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1760105911,,"wq!"
+|2,0,1760693757,,"wq!"
 :q!
-|2,0,1759585329,,"q!"
+|2,0,1760691539,,"q!"
 
 # Search String History (newest to oldest):
 
@@ -26,258 +26,341 @@
 
 # Registers:
 ""1	LINE	0
-	aapiVersion: v1
-|3,1,1,1,1,0,1760105848,"aapiVersion: v1"
+	apiVersion: autoscaling/v1
+|3,1,1,1,1,0,1760609951,"apiVersion: autoscaling/v1"
 "2	LINE	0
-	kind: Pod
-|3,0,2,1,1,0,1760105847,"kind: Pod"
+	kind:
+|3,0,2,1,1,0,1760609951,"kind:"
 "3	LINE	0
-	matadata:
-|3,0,3,1,1,0,1760105847,"matadata:"
+	metadata:
+|3,0,3,1,1,0,1760609951,"metadata:"
 "4	LINE	0
-	  name: myvolsecret
-|3,0,4,1,1,0,1760105847,"  name: myvolsecret"
+	  name: hpa-demo-deployment
+|3,0,4,1,1,0,1760609951,"  name: hpa-demo-deployment"
 "5	LINE	0
 	
-|3,0,5,1,1,0,1760105847,""
+|3,0,5,1,1,0,1760609951,""
 "6	LINE	0
 	spec:
-|3,0,6,1,1,0,1760105847,"spec:"
+|3,0,6,1,1,0,1760609951,"spec:"
 "7	LINE	0
-	  containers:
-|3,0,7,1,1,0,1760105847,"  containers:"
+	  scalerTargetRef:
+|3,0,7,1,1,0,1760609951,"  scalerTargetRef:"
 "8	LINE	0
-	  - name: c1
-|3,0,8,1,1,0,1760105847,"  - name: c1"
+	    apiVersion: apps/v1
+|3,0,8,1,1,0,1760609951,"    apiVersion: apps/v1"
 "9	LINE	0
-	    image: ubuntu
-|3,0,9,1,1,0,1760105847,"    image: ubuntu"
+	    kind: Deployment
+|3,0,9,1,1,0,1760609951,"    kind: Deployment"
 
 # File marks:
-'0  20  0  ~/volsecrets.yml
-|4,48,20,0,1760105911,"~/volsecrets.yml"
-'1  20  0  ~/volsecrets.yml
-|4,49,20,0,1760105856,"~/volsecrets.yml"
-'2  1  31  ~/volsecrets.yml
-|4,50,1,31,1760105743,"~/volsecrets.yml"
-'3  19  31  ~/volsecrets.yml
-|4,51,19,31,1760105743,"~/volsecrets.yml"
-'4  1  31  ~/volsecrets.yml
-|4,52,1,31,1760105743,"~/volsecrets.yml"
-'5  19  31  ~/volsecrets.yml
-|4,53,19,31,1760105743,"~/volsecrets.yml"
-'6  25  33  ~/efsdeploy.yml
-|4,54,25,33,1759586276,"~/efsdeploy.yml"
-'7  12  16  ~/efspvc.yml
-|4,55,12,16,1759585612,"~/efspvc.yml"
-'8  13  60  ~/myefspv.yml
-|4,56,13,60,1759585329,"~/myefspv.yml"
-'9  13  60  ~/myefspv.yml
-|4,57,13,60,1759585208,"~/myefspv.yml"
+'0  11  19  ~/service.yml
+|4,48,11,19,1760694761,"~/service.yml"
+'1  39  19  /tmp/kubectl-edit-3531790782.yaml
+|4,49,39,19,1760693757,"/tmp/kubectl-edit-3531790782.yaml"
+'2  48  19  /tmp/kubectl-edit-998288424.yaml
+|4,50,48,19,1760693185,"/tmp/kubectl-edit-998288424.yaml"
+'3  12  0  ~/tridev/templates/service.yml
+|4,51,12,0,1760691748,"~/tridev/templates/service.yml"
+'4  20  0  ~/tridev/templates/deployhttpd.yml
+|4,52,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+'5  6  12  ~/deployhttpd.yml
+|4,53,6,12,1760691573,"~/deployhttpd.yml"
+'6  1  0  ~/tridev/templates/deployhttpd.yml
+|4,54,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+'7  1  0  ~/tridev/templates/deployhttpd.yml
+|4,55,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+'8  11  19  ~/service.yml
+|4,56,11,19,1760691397,"~/service.yml"
+'9  6  12  ~/deployhttpd.yml
+|4,57,6,12,1760691357,"~/deployhttpd.yml"
 
 # Jumplist (newest first):
--'  20  0  ~/volsecrets.yml
-|4,39,20,0,1760105911,"~/volsecrets.yml"
--'  20  0  ~/volsecrets.yml
-|4,39,20,0,1760105856,"~/volsecrets.yml"
--'  1  31  ~/volsecrets.yml
-|4,39,1,31,1760105799,"~/volsecrets.yml"
--'  1  31  ~/volsecrets.yml
-|4,39,1,31,1760105799,"~/volsecrets.yml"
--'  19  31  ~/volsecrets.yml
-|4,39,19,31,1760105743,"~/volsecrets.yml"
--'  19  31  ~/volsecrets.yml
-|4,39,19,31,1760105743,"~/volsecrets.yml"
--'  1  0  ~/volsecrets.yml
-|4,39,1,0,1760105449,"~/volsecrets.yml"
--'  25  33  ~/efsdeploy.yml
-|4,39,25,33,1759586276,"~/efsdeploy.yml"
--'  25  33  ~/efsdeploy.yml
-|4,39,25,33,1759586276,"~/efsdeploy.yml"
--'  25  33  ~/efsdeploy.yml
-|4,39,25,33,1759586276,"~/efsdeploy.yml"
--'  25  33  ~/efsdeploy.yml
-|4,39,25,33,1759586276,"~/efsdeploy.yml"
--'  25  33  ~/efsdeploy.yml
-|4,39,25,33,1759586276,"~/efsdeploy.yml"
--'  25  33  ~/efsdeploy.yml
-|4,39,25,33,1759586276,"~/efsdeploy.yml"
--'  25  33  ~/efsdeploy.yml
-|4,39,25,33,1759586276,"~/efsdeploy.yml"
--'  25  33  ~/efsdeploy.yml
-|4,39,25,33,1759586276,"~/efsdeploy.yml"
--'  1  0  ~/efsdeploy.yml
-|4,39,1,0,1759585692,"~/efsdeploy.yml"
--'  1  0  ~/efsdeploy.yml
-|4,39,1,0,1759585692,"~/efsdeploy.yml"
--'  1  0  ~/efsdeploy.yml
-|4,39,1,0,1759585692,"~/efsdeploy.yml"
--'  1  0  ~/efsdeploy.yml
-|4,39,1,0,1759585692,"~/efsdeploy.yml"
--'  1  0  ~/efsdeploy.yml
-|4,39,1,0,1759585692,"~/efsdeploy.yml"
--'  1  0  ~/efsdeploy.yml
-|4,39,1,0,1759585692,"~/efsdeploy.yml"
--'  1  0  ~/efsdeploy.yml
-|4,39,1,0,1759585692,"~/efsdeploy.yml"
--'  1  0  ~/efsdeploy.yml
-|4,39,1,0,1759585692,"~/efsdeploy.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  12  16  ~/efspvc.yml
-|4,39,12,16,1759585612,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  1  0  ~/efspvc.yml
-|4,39,1,0,1759585363,"~/efspvc.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585329,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
--'  13  60  ~/myefspv.yml
-|4,39,13,60,1759585208,"~/myefspv.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760694761,"~/service.yml"
+-'  39  19  /tmp/kubectl-edit-3531790782.yaml
+|4,39,39,19,1760693757,"/tmp/kubectl-edit-3531790782.yaml"
+-'  1  0  /tmp/kubectl-edit-3531790782.yaml
+|4,39,1,0,1760693712,"/tmp/kubectl-edit-3531790782.yaml"
+-'  48  19  /tmp/kubectl-edit-998288424.yaml
+|4,39,48,19,1760693185,"/tmp/kubectl-edit-998288424.yaml"
+-'  48  19  /tmp/kubectl-edit-998288424.yaml
+|4,39,48,19,1760693185,"/tmp/kubectl-edit-998288424.yaml"
+-'  1  0  /tmp/kubectl-edit-998288424.yaml
+|4,39,1,0,1760693118,"/tmp/kubectl-edit-998288424.yaml"
+-'  1  0  /tmp/kubectl-edit-998288424.yaml
+|4,39,1,0,1760693118,"/tmp/kubectl-edit-998288424.yaml"
+-'  12  0  ~/tridev/templates/service.yml
+|4,39,12,0,1760691748,"~/tridev/templates/service.yml"
+-'  12  0  ~/tridev/templates/service.yml
+|4,39,12,0,1760691748,"~/tridev/templates/service.yml"
+-'  12  0  ~/tridev/templates/service.yml
+|4,39,12,0,1760691748,"~/tridev/templates/service.yml"
+-'  12  0  ~/tridev/templates/service.yml
+|4,39,12,0,1760691748,"~/tridev/templates/service.yml"
+-'  1  0  ~/tridev/templates/service.yml
+|4,39,1,0,1760691736,"~/tridev/templates/service.yml"
+-'  1  0  ~/tridev/templates/service.yml
+|4,39,1,0,1760691736,"~/tridev/templates/service.yml"
+-'  1  0  ~/tridev/templates/service.yml
+|4,39,1,0,1760691736,"~/tridev/templates/service.yml"
+-'  1  0  ~/tridev/templates/service.yml
+|4,39,1,0,1760691736,"~/tridev/templates/service.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  20  0  ~/tridev/templates/deployhttpd.yml
+|4,39,20,0,1760691670,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691648,"~/tridev/templates/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  6  12  ~/deployhttpd.yml
+|4,39,6,12,1760691573,"~/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  1  0  ~/tridev/templates/deployhttpd.yml
+|4,39,1,0,1760691539,"~/tridev/templates/deployhttpd.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
+-'  11  19  ~/service.yml
+|4,39,11,19,1760691397,"~/service.yml"
 
 # History of marks within files (newest to oldest):
+
+> /tmp/kubectl-edit-3531790782.yaml
+	*	1760693754	0
+	"	39	19
+	^	39	20
+	.	39	19
+	+	39	19
+
+> /tmp/kubectl-edit-998288424.yaml
+	*	1760693182	0
+	"	48	19
+	^	48	20
+	.	48	19
+	+	48	19
+
+> ~/tridev/templates/service.yml
+	*	1760691746	0
+	"	12	0
+	^	12	0
+	.	11	20
+	+	11	20
+
+> ~/service.yml
+	*	1760691715	0
+	"	11	19
+	^	11	20
+	.	11	19
+	+	1	14
+	+	11	19
+
+> ~/tridev/templates/deployhttpd.yml
+	*	1760691668	0
+	"	20	0
+	^	20	0
+	.	19	31
+	+	19	31
+
+> ~/deployhttpd.yml
+	*	1760691571	0
+	"	6	12
+	^	6	13
+	.	6	12
+	+	1	19
+	+	19	30
+	+	6	12
+
+> ~/MyHPA/03_HPA.yml
+	*	1760609957	0
+	"	12	35
+	^	12	36
+	.	12	35
+	+	1	26
+	+	12	35
+
+> ~/MyHPA/02_Service.yml
+	*	1760609458	0
+	"	10	18
+	^	10	19
+	.	10	19
+	+	1	14
+	+	10	19
+
+> ~/MyHPA/01_Deployment.yml
+	*	1760609368	0
+	"	24	24
+	^	24	25
+	.	24	24
+	+	1	19
+	+	24	24
+
+> ~/init.yml
+	*	1760606992	0
+	"	24	32
+	^	24	33
+	.	24	32
+	+	1	87
+	+	1	48
+	+	1	14
+	+	24	32
+
+> ~/init.ylm
+	*	1760606467	0
+	"	1	0
 
 > ~/volsecrets.yml
 	*	1760105909	0
@@ -338,23 +421,6 @@
 	+	1	14
 	+	23	17
 
-> ~/service.yml
-	*	1759506276	0
-	"	11	19
-	^	11	20
-	.	11	19
-	+	1	14
-	+	11	19
-
-> ~/deployhttpd.yml
-	*	1759506185	0
-	"	6	12
-	^	6	13
-	.	6	12
-	+	1	19
-	+	19	30
-	+	6	12
-
 > ~/deployments.yml
 	*	1759296556	0
 	"	19	69
@@ -382,69 +448,3 @@
 	+	1	92
 	+	1	14
 	+	18	88
-
-> ~/nodelabel.yml
-	*	1759158655	0
-	"	12	15
-	^	12	16
-	.	12	2
-	+	9	85
-	+	12	14
-	+	4	19
-	+	11	0
-	+	12	2
-
-> ~/pod6.yml
-	*	1759156976	0
-	"	14	0
-	^	14	0
-	.	14	0
-	+	13	86
-	+	14	0
-
-> ~/pod5.yml
-	*	1759156162	0
-	"	13	85
-	^	13	86
-	.	13	33
-	+	13	85
-	+	14	0
-	+	13	33
-
-> ~/pod5.ym
-	*	1759155863	0
-	"	1	0
-	^	1	0
-	.	1	0
-	+	1	0
-
-> ~/pod4.yml
-	*	1759126253	0
-	"	12	18
-	^	12	19
-	.	9	65
-	+	12	18
-	+	9	65
-
-> ~/pod3.yml
-	*	1759125839	0
-	"	14	84
-	^	14	85
-	.	14	84
-	+	1	9
-	+	14	84
-
-> ~/pod2.yml
-	*	1759121896	0
-	"	12	82
-	^	12	66
-	.	12	65
-	+	12	65
-
-> ~/pod1.yml
-	*	1759119960	0
-	"	9	81
-	^	9	82
-	.	9	82
-	+	17	83
-	+	9	82

@@ -316,3 +316,166 @@ vi volsecrets.yml
 eksctl delete cluster tridevm --region ap-south-1
 eksctl delete cluster tridev --region ap-south-1
 eksctl create cluster --name tridev --region ap-south-1 --node-type t2.small
+ls
+git config --globle user.name "tiru1"
+git --version
+git init
+git install -y
+yum install git -y
+git --version
+    git config --global user.name "tiru1"
+git config --global user.email "tiru1@gmail.com"
+git init
+git branch main
+git branch -m
+git branch -m main
+git add .
+git remote add origin https://github.com/Tirugit1/KubernetCluster.git
+git branch -M main
+git push -u origin main
+git remote add origin https://github.com/Tirugit1/KubernetCluster.git
+tirugit1@gmail.com
+https://github.com/Tirugit1/KubernetCluster.git
+git init
+git remote add origin https://github.com/Tirugit1/KubernetCluster.git
+git remote add origin https://github.com/Tirugit1/Kubernet.git
+git add .
+git commit "Tridev"
+git commit -m "Tridev"
+git remote add origin https://github.com/Tirugit1/Kubernet.git
+git branch -M main
+git push -u origin main
+https://github.com/Tirugit1/Kubernet.git
+git push -u origin main
+git@github.com:Tirugit1/Kubernet.git
+git remote add origin git@github.com:Tirugit1/Kubernet.git
+git branch -M main
+git push -u origin main
+exit
+ls
+cd MyHPA/
+ls
+kubectl apply -f 02_Service.yml
+kubectl apply -f 03_HPA.yml
+vi 03_HPA.yml
+kubectl apply -f 03_HPA.yml
+kubectl run -i --tty load-generator --rm --image=busybox --restart=Never -- /bin/sh -c "while sleep 0.01; do wget -q -O- http://hpa-demo-deployment; done"
+kubectl run -i --tty load-generator --rm --image=busybox ---restart=Never -- /bin/sh -c "while sleep 0.01; do wget -q -O- http://hpa-demo-deployment; done"
+kubectl run -i --tty load-generator --rm --image=busybox --restart=Never -- /bin/sh -c "while sleep 0.01; do wget -q -O- http://hpa-demo-deployment; done"
+exit 
+eksctl delete cluster tridev --region ap-south-1
+ls
+exit
+eksctl create cluster --name tridev --region ap-south-1 --node-type t2.small
+eksctl delete cluster tridev --region ap-south-1
+eksctl create cluster --name tridev --region ap-south-1 --node-type t2.small
+ls
+kubectl get nodes
+vi init.ylm
+vi init.yml
+kubectl apply -f init.yml
+kubectl get pods
+kubectl exec mypod -it -c c2 -- /bin/bash
+kubectl delete -f init.yml
+ls
+kubectl get all
+kubectl get nodes
+kubectl top nodes
+mkdir MyHPA
+cd MuHPA/
+cd MyHPA/
+vi 01_Deployment.yml
+vi 02_Service.yml
+vi 03_HPA.yml
+kubectl apply -f 01_Deployment.yml
+vi 01_Deployment.yml
+kubectl apply -f 01_Deployment.yml
+kubectl apply -f 02_Service.yml
+vi 02_Service.yml
+kubectl apply -f 02_Service.yml
+ls
+vi service.yml
+eksctl create cluster --name tridev --region ap-south-1 --node-type t2.small
+ls
+yum install git -y
+curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3
+chmod 700 get_helm.sh
+./get_helm.sh
+helm version
+helm repo list
+helm list
+helm repo add bitnami https://charts.bitnami.com/bitnami
+helm repo list
+helm repo remove bitnami
+helm repo add stabel https://charts.bitnami.com/bitnami
+helm search repo jenkin
+helm search repo mysql
+helm install demo-mysql stabel/mysql
+helm list
+kubectl get all
+helm pull stabel/mysql
+ls
+tar -xvzf mysql-14.0.3.tgz
+ls
+cd mysql/
+ls
+cd templates/
+ls
+helm list
+cd ..
+helm list
+hel uninstall demo-mysql
+helm uninstall demo-mysql
+kubectl get all
+vi deployhttpd.yml
+vi service.yml
+helm cerate tridev
+helm create tridev
+ls
+cd tridev/
+ls
+cd templates/
+ls
+rm -rf *
+vi deployhttpd.yml
+cd ..
+vi deployhttpd.yml
+cd tridev/
+ls
+cd templates/
+ls
+vi deployhttpd.yml
+vi service.yml
+cd
+helm list
+helm install mytridev tridev
+helm list
+kubectl get all
+kubectl get pods -o wide
+helm uninstall mytridev
+kubctl get all
+kubectl get all
+helm repo list
+helm reop remove stabel
+helm repo remove stabel
+hel version
+helm version
+helm repo add prometheus-grafana-tridev https://prometheus-community.github.io/helm-charts
+helm repo list
+helm repo update
+helm pull prometheus-grafana-tridev/kube-promtheus-stack
+helm pull prometheus-grafana-tridev/kube-prometheus-stack
+ls
+tar -xvzf kube-prometheus-stack-78.3.0.tgz
+ls
+cd kube-prometheus-stack
+cd templates/
+ls
+cd
+helm install prometheus prometheus-grafana-tridev/kube-prometheus-stack
+kubectl get all
+kubectl edit svc prometheus-kube-prometheus-prometheus
+kubectl get all
+kubectl edit svc prometheus-grafana
+kubectl get all
+eksctl delete cluster tridev --region ap-south-1
